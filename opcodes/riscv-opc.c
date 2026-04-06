@@ -3591,7 +3591,7 @@ const struct riscv_opcode riscv_opcodes[] =
 {"mips.sdp", 0, INSN_CLASS_XMIPSLSP, "t,r,Xm^(s)", MATCH_MIPS_SDP, MASK_MIPS_SDP, match_opcode, 0 },
 {"mips.swp", 0, INSN_CLASS_XMIPSLSP, "t,r,Xm&(s)", MATCH_MIPS_SWP, MASK_MIPS_SWP, match_opcode, 0 },
 
-/* Esperanto mask instructions */
+/* XAIFET mask instructions.  */
 {"aif.maskand",       64, INSN_CLASS_XAIFET,  "XeM,XeN,Xen",   MATCH_MASKAND,       MASK_MASKAND,       match_opcode, 0 },
 {"aif.masknot",       64, INSN_CLASS_XAIFET,  "XeM,XeN",     MATCH_MASKNOT,       MASK_MASKNOT,       match_opcode, 0 },
 {"aif.maskor",        64, INSN_CLASS_XAIFET,  "XeM,XeN,Xen",   MATCH_MASKOR,        MASK_MASKOR,        match_opcode, 0 },
@@ -3603,7 +3603,7 @@ const struct riscv_opcode riscv_opcodes[] =
 {"aif.mova.m.x",      64, INSN_CLASS_XAIFET,  "s",       MATCH_MOVA_M_X,      MASK_MOVA_M_X,      match_opcode, 0 },
 {"aif.mova.x.m",      64, INSN_CLASS_XAIFET,  "d",       MATCH_MOVA_X_M,      MASK_MOVA_X_M,      match_opcode, 0 },
 
-/* Esperanto packed-single instructions */
+/* XAIFET packed-single instructions.  */
 /* load and store */
 {"aif.flq2",           64, INSN_CLASS_XAIFET,  "D,o(s)",     MATCH_FLQ2,      MASK_FLQ2,      match_opcode, INSN_DREF|INSN_32_BYTE },
 {"aif.flw.ps",         64, INSN_CLASS_XAIFET,  "D,o(s)",     MATCH_FLW_PS,    MASK_FLW_PS,    match_opcode, INSN_DREF|INSN_32_BYTE },
@@ -3723,7 +3723,7 @@ const struct riscv_opcode riscv_opcodes[] =
 {"aif.frsq.ps",        64, INSN_CLASS_XAIFET,  "D,S",        MATCH_FRSQ_PS,             MASK_FRSQ_PS,             match_opcode, 0 },
 {"aif.fsin.ps",        64, INSN_CLASS_XAIFET,  "D,S",        MATCH_FSIN_PS,             MASK_FSIN_PS,             match_opcode, 0 },
 
-/* Esperanto packed-integer instructions */
+/* XAIFET packed-integer instructions.  */
 {"aif.fadd.pi",      64, INSN_CLASS_XAIFET,  "D,S,T",    MATCH_FADD_PI,      MASK_FADD_PI,      match_opcode, 0 },
 {"aif.faddi.pi",     64, INSN_CLASS_XAIFET,  "D,S,Xey",    MATCH_FADDI_PI,     MASK_FADDI_PI,     match_opcode, 0 },
 {"aif.fand.pi",      64, INSN_CLASS_XAIFET,  "D,S,T",    MATCH_FAND_PI,      MASK_FAND_PI,      match_opcode, 0 },
@@ -3763,11 +3763,11 @@ const struct riscv_opcode riscv_opcodes[] =
 {"aif.fsub.pi",      64, INSN_CLASS_XAIFET,  "D,S,T",    MATCH_FSUB_PI,      MASK_FSUB_PI,      match_opcode, 0 },
 {"aif.fxor.pi",      64, INSN_CLASS_XAIFET,  "D,S,T",    MATCH_FXOR_PI,      MASK_FXOR_PI,      match_opcode, 0 },
 
-/* Esperanto render target support instructions */
+/* XAIFET render target support instructions.  */
 {"aif.bitmixb",      64, INSN_CLASS_XAIFET,  "d,s,t",  MATCH_BITMIXB, MASK_BITMIXB, match_opcode, 0 },
 {"aif.packb",        64, INSN_CLASS_XAIFET,  "d,s,t",  MATCH_PACKB,   MASK_PACKB,   match_opcode, 0 },
 
-/* Esperanto scalar atomic instructions */
+/* XAIFET scalar atomic instructions.  */
 {"aif.amoaddg.d",     64, INSN_CLASS_XAIFET,  "d,t,0(s)", MATCH_AMOADDG_D,     MASK_AMOADDG_D,     match_opcode, INSN_DREF|INSN_8_BYTE },
 {"aif.amoaddg.d",     64, INSN_CLASS_XAIFET,  "d,s,t",    MATCH_AMOADDG_D,     MASK_AMOADDG_D,     match_opcode, INSN_ALIAS|INSN_DREF|INSN_8_BYTE },
 {"aif.amoaddg.w",     64, INSN_CLASS_XAIFET,  "d,t,0(s)", MATCH_AMOADDG_W,     MASK_AMOADDG_W,     match_opcode, INSN_DREF|INSN_4_BYTE },
@@ -3849,7 +3849,7 @@ const struct riscv_opcode riscv_opcodes[] =
 {"aif.amoxorl.w",     64, INSN_CLASS_XAIFET,  "d,t,0(s)", MATCH_AMOXORL_W,     MASK_AMOXORL_W,     match_opcode, INSN_DREF|INSN_4_BYTE },
 {"aif.amoxorl.w",     64, INSN_CLASS_XAIFET,  "d,s,t",    MATCH_AMOXORL_W,     MASK_AMOXORL_W,     match_opcode, INSN_ALIAS|INSN_DREF|INSN_4_BYTE },
 
-/* Esperanto packed atomic instructions */
+/* XAIFET packed atomic instructions.  */
 {"aif.famoaddg.pi",  64, INSN_CLASS_XAIFET,  "D,S(t)",   MATCH_FAMOADDG_PI,  MASK_FAMOADDG_PI,  match_opcode, INSN_DREF|INSN_32_BYTE },
 {"aif.famoaddg.pi",  64, INSN_CLASS_XAIFET,  "D,S,t",    MATCH_FAMOADDG_PI,  MASK_FAMOADDG_PI,  match_opcode, INSN_ALIAS|INSN_DREF|INSN_32_BYTE },
 {"aif.famoaddl.pi",  64, INSN_CLASS_XAIFET,  "D,S(t)",   MATCH_FAMOADDL_PI,  MASK_FAMOADDL_PI,  match_opcode, INSN_DREF|INSN_32_BYTE },
@@ -3895,7 +3895,7 @@ const struct riscv_opcode riscv_opcodes[] =
 {"aif.famoxorl.pi",  64, INSN_CLASS_XAIFET,  "D,S(t)",   MATCH_FAMOXORL_PI,  MASK_FAMOXORL_PI,  match_opcode, INSN_DREF|INSN_32_BYTE },
 {"aif.famoxorl.pi",  64, INSN_CLASS_XAIFET,  "D,S,t",    MATCH_FAMOXORL_PI,  MASK_FAMOXORL_PI,  match_opcode, INSN_ALIAS|INSN_DREF|INSN_32_BYTE },
 
-/* Esperanto packed memory operations to coherent memory */
+/* XAIFET packed memory operations to coherent memory.  */
 {"aif.fgbg.ps",   64, INSN_CLASS_XAIFET,  "D,S(t)",  MATCH_FGBG_PS,  MASK_FGBG_PS,  match_opcode, INSN_DREF|INSN_32_BYTE },
 {"aif.fgbg.ps",   64, INSN_CLASS_XAIFET,  "D,S,t",   MATCH_FGBG_PS,  MASK_FGBG_PS,  match_opcode, INSN_ALIAS|INSN_DREF|INSN_32_BYTE },
 {"aif.fgbl.ps",   64, INSN_CLASS_XAIFET,  "D,S(t)",  MATCH_FGBL_PS,  MASK_FGBL_PS,  match_opcode, INSN_DREF|INSN_32_BYTE },
@@ -3929,7 +3929,7 @@ const struct riscv_opcode riscv_opcodes[] =
 {"aif.fswl.ps",   64, INSN_CLASS_XAIFET,  "D,0(s)",  MATCH_FSWL_PS,  MASK_FSWL_PS,  match_opcode, INSN_DREF|INSN_32_BYTE },
 {"aif.fswl.ps",   64, INSN_CLASS_XAIFET,  "D,s",     MATCH_FSWL_PS,  MASK_FSWL_PS,  match_opcode, INSN_ALIAS|INSN_DREF|INSN_32_BYTE },
 
-/* Esperanto scalar memory operations to coherent memory */
+/* XAIFET scalar memory operations to coherent memory.  */
 {"aif.sbg",       64, INSN_CLASS_XAIFET,  "t,0(s)",  MATCH_SBG,      MASK_SBG,      match_opcode, INSN_DREF|INSN_1_BYTE },
 {"aif.sbg",       64, INSN_CLASS_XAIFET,  "t,s",     MATCH_SBG,      MASK_SBG,      match_opcode, INSN_ALIAS|INSN_DREF|INSN_1_BYTE },
 {"aif.sbl",       64, INSN_CLASS_XAIFET,  "t,0(s)",  MATCH_SBL,      MASK_SBL,      match_opcode, INSN_DREF|INSN_1_BYTE },

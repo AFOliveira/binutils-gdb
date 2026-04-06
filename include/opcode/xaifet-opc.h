@@ -1,7 +1,7 @@
 /* Automatically generated from JSON description by esp-opcodes.  */
-#ifndef RISCV_ESPERANTO_OPC_H
-#define RISCV_ESPERANTO_OPC_H
-/* Esperanto new instructions */
+#ifndef RISCV_XAIFET_OPC_H
+#define RISCV_XAIFET_OPC_H
+/* XAIFET vendor instructions.  */
 #define MATCH_AMOADDG_D 0x0200303b
 #define MASK_AMOADDG_D  0xfe00707f
 #define MATCH_AMOADDG_W 0x0200203b
@@ -430,7 +430,7 @@
 #define MASK_SHG  0xfe007fff
 #define MATCH_SHL 0x1800303b
 #define MASK_SHL  0xfe007fff
-/* Esperanto user CSRs */
+/* XAIFET user CSRs.  */
 #define CSR_TENSOR_REDUCE 0x800
 #define CSR_TENSOR_FMA 0x801
 #define CSR_TENSOR_CONV_SIZE 0x802
@@ -468,12 +468,12 @@
 #define CSR_PORTHEADNB2 0xcce
 #define CSR_PORTHEADNB3 0xccf
 #define CSR_HARTID 0xcd0
-/* Esperanto supervisor CSRs */
+/* XAIFET supervisor CSRs.  */
 #define CSR_PORTCTRL0 0x9cc
 #define CSR_PORTCTRL1 0x9cd
 #define CSR_PORTCTRL2 0x9ce
 #define CSR_PORTCTRL3 0x9cf
-/* Esperanto machine CSRs */
+/* XAIFET machine CSRs.  */
 #define CSR_MATP 0x7c0
 #define CSR_MINSTMASK 0x7cd
 #define CSR_MINSTMATCH 0x7ce

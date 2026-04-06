@@ -1791,7 +1791,7 @@ validate_riscv_insn (const struct riscv_opcode *opc, int length)
 		    goto unknown_validate_operand;
 		}
 		break;
-	    case 'e': /* Vendor-specific (Esperanto) operands. */
+	    case 'e': /* Vendor-specific (XAIFET) operands. */
 	      switch (*++oparg)
 		{
 		case 'M':	USE_BITS (OP_MASK_RD,		OP_SH_RD);	break;
@@ -4175,7 +4175,7 @@ riscv_ip (char *str, struct riscv_cl_insn *ip, expressionS *imm_expr,
 			goto unknown_riscv_ip_operand;
 		    }
 		  break;
-		case 'e': /* Vendor-specific (Esperanto) operands. */
+		case 'e': /* Vendor-specific (XAIFET) operands. */
 		  switch (*++oparg)
 		    {
 		    case 'g':		/* Graphics Downconvert shift amount, 0 - 31.  */
