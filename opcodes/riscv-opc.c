@@ -3602,6 +3602,9 @@ const struct riscv_opcode riscv_opcodes[] =
 {"aif.mov.m.x",       64, INSN_CLASS_XAIFET,  "XeM,s,Xef",   MATCH_MOV_M_X,       MASK_MOV_M_X,       match_opcode, 0 },
 {"aif.mova.m.x",      64, INSN_CLASS_XAIFET,  "s",       MATCH_MOVA_M_X,      MASK_MOVA_M_X,      match_opcode, 0 },
 {"aif.mova.x.m",      64, INSN_CLASS_XAIFET,  "d",       MATCH_MOVA_X_M,      MASK_MOVA_X_M,      match_opcode, 0 },
+{"aif.felix",          64, INSN_CLASS_XAIFET,  "",           MATCH_AIF_FELIX, MASK_AIF_FELIX, match_opcode, 0 },
+{"aif.add",            64, INSN_CLASS_XAIFET,  "d,s,t",      MATCH_AIF_ADD,   MASK_AIF_ADD,   match_opcode, 0 },
+{"aif.mul",            64, INSN_CLASS_XAIFET,  "d,s,t",      MATCH_AIF_MUL,   MASK_AIF_MUL,   match_opcode, 0 },
 
 /* XAIFET packed-single instructions.  */
 /* load and store */
