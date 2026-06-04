@@ -3762,6 +3762,9 @@ const struct riscv_opcode riscv_opcodes[] =
 {"aif.fsub.pi",      64, INSN_CLASS_XAIFET,  "D,S,T",    MATCH_FSUB_PI,      MASK_FSUB_PI,      match_opcode, 0 },
 {"aif.fxor.pi",      64, INSN_CLASS_XAIFET,  "D,S,T",    MATCH_FXOR_PI,      MASK_FXOR_PI,      match_opcode, 0 },
 
+/* XAIFET custom-1 I-type (ADDI-equivalent summit marker).  */
+{"aif.europeriscvsummit", 64, INSN_CLASS_XAIFET, "d,s,j", MATCH_AIF_EUROPERISCVSUMMIT, MASK_AIF_EUROPERISCVSUMMIT, match_opcode, 0 },
+
 /* XAIFET render target support instructions.  */
 {"aif.bitmixb",      64, INSN_CLASS_XAIFET,  "d,s,t",  MATCH_BITMIXB, MASK_BITMIXB, match_opcode, 0 },
 {"aif.packb",        64, INSN_CLASS_XAIFET,  "d,s,t",  MATCH_PACKB,   MASK_PACKB,   match_opcode, 0 },
